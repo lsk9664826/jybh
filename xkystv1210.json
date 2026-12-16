@@ -1,0 +1,234 @@
+{
+  "spider": "./spider.jar",
+  "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
+  "logo": "https://mpimg.cn/view.php/d9acac87d4d26ce6f54dd3f1bcbb9fe2.png",
+  "danmaku": "http://34.3.101.134:9321/87654321",
+  "warningText": "本软件仅限内部使用 请勿公开传播 \n长期维护 切勿贩卖 \n定期重置APP获取新线路 \n更新地址：link3.cc/jyqh",
+  "sites": [
+    {
+      "key": "cy_douban_search",
+      "name": "公众号：机缘宝盒 买3A盒子加微信：kai9664826 软件免费如购买请退款差评",
+      "type": 3,
+      "api": "csp_DoubanSearch",
+      "group": "预告",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "config",
+      "name": "⚙配置┃中心",
+      "type": 3,
+      "api": "csp_Config",
+      "playerType": 2
+    },
+    {
+      "key": "猎手",
+      "name": "❤主线┃3840",
+      "type": 3,
+      "api": "https://raw.giteeusercontent.com/li-shengkai/qh/raw/master/js/猎手.py"
+    },
+    {
+      "key": "山木",
+      "name": "❤主01┃3840",
+      "type": 3,
+      "api": "./lib/珀末4k.py"
+    },
+    {
+      "key": "SZ",
+      "name": "❤主02┃3840",
+      "type": 3,
+      "api": "./lib/e02034214f0705bfe1e5f4d936f0925f.py"
+    },
+    {
+      "key": "咕噜",
+      "name": "❤主03┃3840",
+      "type": 3,
+      "api": "./lib/波莫4K.py"
+    },
+    {
+      "key": "cy_mino",
+      "name": "❤主04┃3840",
+      "type": 3,
+      "api": "csp_MiNO",
+      "group": "4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_hetun",
+      "name": "❤主05┃3840",
+      "type": 3,
+      "api": "csp_Hetun",
+      "group": "4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_tiantang",
+      "name": "❤主06┃3840",
+      "type": 3,
+      "api": "csp_Tiantang",
+      "group": "4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_piandi",
+      "name": "❤主07┃3840",
+      "type": 3,
+      "api": "csp_Piandi",
+      "group": "4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_gz",
+      "name": "❤主08┃3840",
+      "type": 3,
+      "api": "csp_GZ",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "4kav",
+      "name": "❤主09┃3840",
+      "type": 3,
+      "api": "./lib/1fa2308fcccbbd9d125344104d9ca158.py"
+    },
+    {
+      "key": "布布",
+      "name": "❤主10┃3840",
+      "type": 3,
+      "api": "./lib/254f42dd986cccf7bec7c7f069ef5346.py",
+      "style": {
+        "type": "rect",
+        "ratio": 1.33
+      },
+      "changeable": 1
+    },
+    {
+      "key": "cy_huayi",
+      "name": "🌀主01┃1920",
+      "type": 3,
+      "api": "csp_HuaYi",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_xpg",
+      "name": "🌀主02┃1920",
+      "type": 3,
+      "api": "csp_Xpg",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "金牌123",
+      "name": "🌀主03┃1920",
+      "type": 3,
+      "api": "./lib/金牌影院.js"
+    },
+    {
+      "key": "cy_dsx",
+      "name": "🌀主04┃1920",
+      "type": 3,
+      "api": "csp_DsxApp",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_y5",
+      "name": "🌀主05┃1920",
+      "type": 3,
+      "api": "csp_Y5",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_wupingtai",
+      "name": "🌀主06┃1920",
+      "type": 3,
+      "api": "csp_WuPingTai",
+      "group": "聚合",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_zyt",
+      "name": "🌀主07┃1920",
+      "type": 3,
+      "api": "csp_ZiYouTong",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "讴歌",
+      "name": "💿盘01┃3840",
+      "type": 3,
+      "api": "./lib/欧歌免登录夸克.py"
+    },
+    {
+      "key": "花卷",
+      "name": "💿盘02┃3840",
+      "type": 3,
+      "api": "./lib/花卷免登录夸克.py"
+    },
+    {
+      "key": "木偶",
+      "name": "💿盘03┃3840",
+      "type": 3,
+      "api": "./lib/木偶免登录夸克.py"
+    },
+    {
+      "key": "玩偶",
+      "name": "💿盘04┃3840",
+      "type": 3,
+      "api": "./lib/玩偶免登录夸克.py"
+    },
+    {
+      "key": "聚合短剧",
+      "name": "🔥精选短剧",
+      "type": 3,
+      "api": "./lib/聚合短剧.js",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    }
+  ],
+  "parses": [
+    {
+      "name": "解析聚合",
+      "type": 1,
+      "url": ""
+    }
+  ],
+  "lives": [
+    {
+      "name": "机缘宝盒",
+      "type": 0,
+      "url": "http://38.75.136.137:88/api/tvlist.php",
+      "ua": "okhttp/3.15,AptvPlayer/1.4.0",
+      "timeout": 5,
+      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
+      "logo": "https://11.112114.xyz/logo/{name}.png"
+    }
+  ]
+}
